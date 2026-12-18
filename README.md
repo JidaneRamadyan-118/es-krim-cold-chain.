@@ -64,4 +64,7 @@ Bottleneck = stasiun dengan utilisasi tertinggi (seri → antrian terpanjang)
 
 ## Penulis
 
-Isi nama, NIM, dan kelas Anda di sini.
+1. Muh Jidane Ramadyan H (2610312118)
+2. Clara Lafly Andika (2610312124)
+3. Aura Cahaya Khamilah (2610312126)
+4. Clara Lafly Andika (2610312124)
